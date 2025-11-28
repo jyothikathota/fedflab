@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6ff;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #9a0000, #ff4d4d);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* Navigation bar */
+nav {
+    background: #222;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #f0f0f0;
+    margin: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(to right, #ffe6e6, #ffffff);
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.hero h2 {
+    color: #9a0000;
+}
+
+/* Cards Section */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    border-left: 6px solid #9a0000;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    color: #9a0000;
+}
+
+/* Footer */
+footer {
+    background: #9a0000;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
